@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3117bc18769c64f7089059ce7ebf91e9",
+    "content-hash": "e773975d5d2d5eb9b33fb27f4159e369",
     "packages": [
         {
             "name": "collectioning/collection",
@@ -12,7 +12,7 @@
             "dist": {
                 "type": "path",
                 "url": "../Collectioning",
-                "reference": "8d0bf8ed56c06ff84d54a99abaadcaab55da11c2"
+                "reference": "82194f4f9f67bb53a2536c5a15e1d924f0ec8991"
             },
             "require": {
                 "doctrine/doctrine-bundle": "^3.2",
@@ -75,11 +75,11 @@
                 ]
             },
             "license": [
-                "proprietary"
+                "PolyForm-Noncommercial-1.0.0"
             ],
             "description": "Symfony collection-query primitive for filtering, sorting, pagination, projection, counts and realtime collection invalidation.",
             "transport-options": {
-                "symlink": false,
+                "symlink": true,
                 "relative": true
             }
         },
@@ -1547,7 +1547,7 @@
             "dist": {
                 "type": "path",
                 "url": "../Objecting",
-                "reference": "8d30b78e3cde74885c0a029f00b850d2abd42311"
+                "reference": "4f25833b58ac64fb61b9a3d734d7d546f13ca4ab"
             },
             "require": {
                 "doctrine/orm": "^3.3",
@@ -1632,6 +1632,12 @@
                     "@test:backend-adoption",
                     "@test:backend-handoff",
                     "@test:backend-adoption-packet"
+                ],
+                "cs:check": [
+                    "php-cs-fixer fix --dry-run --diff --verbose"
+                ],
+                "cs:fix": [
+                    "php-cs-fixer fix --verbose"
                 ],
                 "phpstan": [
                     "phpstan analyse src tests tools --memory-limit=1G"
@@ -1722,13 +1728,14 @@
                     "@php vendor/bin/gating check --target=."
                 ],
                 "quality": [
+                    "@cs:check",
                     "@phpstan",
                     "@test",
                     "@gate"
                 ]
             },
             "license": [
-                "MIT"
+                "PolyForm-Noncommercial-1.0.0"
             ],
             "authors": [
                 {
@@ -1739,7 +1746,7 @@
             ],
             "description": "Objecting process app",
             "transport-options": {
-                "symlink": false,
+                "symlink": true,
                 "relative": true
             }
         },
@@ -7218,7 +7225,7 @@
             "dist": {
                 "type": "path",
                 "url": "../Tabling",
-                "reference": "0110010c7a5502b3c4736cfb6d7157e7ecb3c9bc"
+                "reference": "e42a781348a0150f25e9775b6faf2a67f80cf69a"
             },
             "require": {
                 "collectioning/collection": "dev-master",
@@ -7278,11 +7285,11 @@
                 ]
             },
             "license": [
-                "proprietary"
+                "PolyForm-Noncommercial-1.0.0"
             ],
             "description": "Symfony backend table-definition primitive for provider-neutral columns, filters, actions and security.",
             "transport-options": {
-                "symlink": false,
+                "symlink": true,
                 "relative": true
             }
         },

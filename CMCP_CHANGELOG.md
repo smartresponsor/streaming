@@ -302,3 +302,36 @@
 
 Что имеем? The bounded Streaming RC hardening is implemented, verified by all applicable PHP/Symfony/Canon gates, committed, and published to origin/master. No authorized in-scope code/config/test tail remains.
 Что осталось? Publish this factual journal closure and confirm the final clean synchronized repository state. The host-level npm ENOSPC condition remains external to Streaming and prevented only the non-applicable browser tooling rerun.
+
+
+## engine-20260928094358-streaming-ba19be
+
+### Reconnaissance and baseline
+
+- Read the complete authoritative task specification and resolved `D:\\PhpstormProjects\\www\\Streaming` only through Console MCP.
+- Read the fresh CanonScanning Gating RED report and reusable Inspecting report for fingerprint `cf2990b7fea63abf4a1fe9db6a4d771d3a18f6e60e1a09a064aaa1eac2348082`; Inspecting reported no PHP-structure findings, with Semgrep timing out upstream.
+- Read Streaming README, development/production Composer manifests, Gating profile, package scripts, source/tests, Git state, and prior CMCP journal; read mandatory Objecting/Cruding/Viewing/Interfacing contracts and normative Canon023/052 plus related Canon022/043 and Gating enforcement.
+- Entry Git state: `master` at `8b3740d361a458efdedfe34f4394779c0c5a744f`, tracking `origin/master`, ahead 0 / behind 0; only modified path was `.gating/README.md`, containing an invalid copy of the Gating owner README.
+- Canon023 mapping: every local first-party Composer `path` repository must use `options.symlink=true`; Collectioning, Objecting, and Tabling currently violate this.
+- Canon052 mapping: `gating/gate` is correctly declared/symlinked and included in Composer quality, but consumer `.gating/` incorrectly contains a tracked copy of Gating executable/policy source. Consumer `.gating/` must remain generated artifact state plus an optional non-executable boundary README.
+- RC-critical work selected: restore all local sibling development symlinks, remove copied Gating owner state from Git tracking without deleting working-tree files, preserve a canonical boundary README, and refresh deterministic/coverage verification.
+- Growth work remains separate: concrete Kafka/Redpanda transport, schema registry integration, producer/consumer runtime, topic provisioning, replay/offset operations, HA/DR, and operational UI after a concrete use case requires them.
+
+Что имеем? Two hard canon defects are factually localized to development Composer linkage and consumer Gating topology; product runtime/source behavior does not require expansion.
+Что осталось? Apply bounded remediation, refresh coverage and applicable deterministic gates, re-run Gating/Inspecting after mutation, then integrate and publish if green.
+
+
+### Implementation and acceptance
+
+- Changed Collectioning, Objecting, and Tabling development path repositories to `options.symlink=true` per Canon023; package-scoped Composer lock refresh updated their current sibling references and transport metadata, and `composer install` confirmed all three are junction-linked from sibling worktrees.
+- Removed the tracked consumer `.gating/README.md` from the Git index while preserving its physical canonical boundary text; the copied Gating owner tree was retained only under/within ignored generated `.gating` artifact state, with no destructive filesystem deletion. `.gitignore` now excludes the entire consumer `.gating/` surface.
+- `composer validate --strict --check-lock`: GREEN.
+- `composer quality`: GREEN — PHP-CS-Fixer, PHPStan, PHPUnit 10 tests / 32 assertions, standard Gating 9 rules / 0 failures / 0 warnings.
+- Fresh Xdebug path coverage execution: GREEN, 10 tests / 32 assertions; canonical coverage evidence refreshed.
+- `npm test`: GREEN — Playwright tooling 1/1 and behavioral coverage evidence regenerated; `npm audit --audit-level=high`: GREEN, 0 vulnerabilities.
+- Post-mutation Inspecting durable report `D--PhpstormProjects-www-Streaming-20260928-100001.json`: GREEN, PHPStan 0 errors and 0 findings across PHP structure analysis.
+- Final RC validation: GREEN (`rc_diagnostic_green`), 0 blockers, 0 warnings, 0 canon issues.
+- No product PHP behavior, route, form, navigation, template, browser UI, mobile UI, or user flow changed; screenshots are not applicable to this remediation slice.
+
+Что имеем? The Canon023/052 RED backlog and stale verification-evidence tails are closed with fresh green acceptance across Composer, PHP quality/tests/coverage, Playwright, security audit, Inspecting, and RC validation.
+Что осталось? Commit the coherent canon-remediation set, publish `master`, and verify final HEAD/upstream/worktree state.
