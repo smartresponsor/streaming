@@ -9,6 +9,7 @@
     "php": "^8.4",
     "collectioning/collection": "dev-master",
     "cruding/crud": "dev-master",
+    "failing/failure": "dev-master",
     "easycorp/easyadmin-bundle": "^5.0",
     "interfacing/interface": "dev-master",
     "objecting/object": "dev-master",
@@ -67,6 +68,11 @@
     {
       "type": "vcs",
       "url": "git@github.com:smartresponsor/viewing.git"
+    },
+    {
+      "type": "vcs",
+      "url": "https://github.com/smartresponsor/failing.git",
+      "no-api": true
     },
     {
       "type": "vcs",
