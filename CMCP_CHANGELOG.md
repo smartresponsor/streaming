@@ -363,3 +363,21 @@
 
 Что имеем? The factual Canon052 RED root cause is removed from the consumer filesystem without destructive cleanup, while Streaming product behavior and broker-neutral boundaries remain unchanged and deterministic RC gates are GREEN.
 Что осталось? Commit and publish this task-specific orchestration journal entry, then verify final clean synchronized Git state.
+
+## engine-20260930210644-streaming-200520
+
+### Reconnaissance, canon mapping, and current-state verification
+
+- Resolved Streaming exclusively through Console MCP at `D:\\PhpstormProjects\\www\\Streaming`; entry Git state was clean `master` at `b8f10e8e3a46b456ebbe625f772f4576495fe835`, tracking `origin/master`, ahead 0 / behind 0.
+- Read the authoritative execution specification, supplied CanonScanning RED report, reusable Inspecting report, current Streaming README/Composer manifests/Gating profile, prior orchestration journal, and the mandatory Objecting/Cruding/Viewing/Interfacing plus Gating/Canonization contract contour.
+- Consulted normative Canon052 directly: canonical PHP consumers execute Gating through Composer, while consumer-local `.gating/` is artifact-only and must not contain a mirrored runtime/policy tree.
+- Target-to-canon mapping remains `streaming/stream` -> `App\\Streaming\\`; `Stream*` is the subject vocabulary; zero generic CRUD remains correct; broker/runtime selection is outside this RC remediation.
+- Market/maturity check reconfirmed the current boundary: durable replay, consumer state/groups, schema/version compatibility, idempotency/retry/DLQ, and observability are mature streaming expectations; concrete Kafka/Redpanda runtime, provisioning, schema-registry integration, HA/DR, and operational UI remain growth work pending a real Streaming use case.
+- The supplied 2026-09-29 CanonScanning report was RED only on Canon052 because a copied Gating owner tree existed under consumer `.gating/`. Current filesystem inspection shows `.gating/AGENTS.md` is absent; the prior non-destructive quarantine remediation is still in effect, so the upstream RED evidence is stale for the current repository state.
+- Fresh `composer validate --strict --check-lock`: GREEN.
+- Fresh `composer quality`: GREEN — PHP-CS-Fixer clean, PHPStan 0 errors, PHPUnit 10 tests / 32 assertions, Gating 9 rules / 0 failures / 0 warnings.
+- Fresh RC validation: GREEN — `rc_diagnostic_green`, 0 blockers, 0 warnings, 0 canon issues; validation also re-ran Composer validation, PHPStan, PHPUnit, and Xdebug path coverage successfully.
+- No product PHP, Composer dependency, route, form, navigation, template, browser/mobile UI, persistence, or business behavior changed in this execution window. Therefore behavioral UI and screenshot evidence are not applicable.
+
+Что имеем? The Canon052 remediation is factually present in the current filesystem, all applicable deterministic RC gates are freshly GREEN, and Streaming remains broker-neutral with no user-observable change.
+Что осталось? Commit and publish this execution-window journal update, then confirm final clean synchronized HEAD/worktree/upstream state.
