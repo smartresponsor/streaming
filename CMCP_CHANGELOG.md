@@ -335,3 +335,31 @@
 
 Что имеем? The Canon023/052 RED backlog and stale verification-evidence tails are closed with fresh green acceptance across Composer, PHP quality/tests/coverage, Playwright, security audit, Inspecting, and RC validation.
 Что осталось? Commit the coherent canon-remediation set, publish `master`, and verify final HEAD/upstream/worktree state.
+
+## engine-20260930015059-streaming-f4aab1
+
+### Reconnaissance and baseline
+
+- Resolved Streaming exclusively through Console MCP at `D:\\PhpstormProjects\\www\\Streaming`; initial Git state was clean `master` at `5469e19cd466139404b18e882d361f9b845e0b0c`, tracking `origin/master` at 0 ahead / 0 behind.
+- Read the current Streaming README, development and production Composer manifests, Gating profile, source/test inventory, prior orchestration journal, current CanonScanning RED report, and reusable Inspecting evidence.
+- Read mandatory Objecting, Cruding, Viewing, and Interfacing README/Composer contracts; read Gating README/AGENTS and Canonization README/AGENTS plus normative Canon022, Canon023, Canon043, and Canon052 textual rules.
+- Target-to-canon mapping remains `streaming/stream` -> `App\\Streaming\\` with `Stream*` subject vocabulary, zero generic CRUD ownership, standalone dependency baseline, live local Composer development linkage, and Composer-owned Gating execution.
+- The supplied CanonScanning RED report failed only Canon052 because consumer `.gating/` contained a copied Gating owner engine/policy tree. Current `composer gate` and RC validation were already green because that deeper filesystem artifact-topology violation is outside the reduced local profile.
+- Market/maturity baseline: mature Kafka-compatible platforms treat schema/version compatibility, replay/durability, observability, governance, HA/DR, and operational controls as standard maturity capabilities. These remain growth work; no broker SDK, topic provisioning, persistence/outbox, replay administration, or UI belongs in this RC slice before a concrete Streaming use case requires them.
+
+### RC-critical remediation
+
+- Confirmed the RED cause against the current filesystem: ignored `.gating/AGENTS.md`, `.gating/MANIFEST.json`, README, executable, policy, and owner-source material were physically present despite a clean Git worktree.
+- Preserved all legacy material non-destructively by moving the entire `.gating/` directory to ignored generated quarantine `var/canon052-quarantine-gating-owner-copy-20260929`.
+- No file was deleted, reset, cleaned, stashed, overwritten, or moved outside the Streaming workspace. No product PHP, Composer dependency, route, UI, form, navigation, persistence, or business behavior changed.
+- Canon052 consumer topology is now aligned with the textual rule: no executable/normative Gating owner tree remains under consumer `.gating/`; Gating continues to be consumed through Composer and `vendor/bin/gating`.
+
+### Verification
+
+- `composer quality`: GREEN — PHP-CS-Fixer 0 fixes, PHPStan 0 errors, PHPUnit 10 tests / 32 assertions, Gating 9 rules / 0 failures / 0 warnings.
+- RC validation: GREEN — `rc_diagnostic_green`, 0 blockers, 0 warnings, 0 canon issues; Composer validation, PHPStan, PHPUnit, and Xdebug path coverage all passed.
+- Existing Inspecting evidence remains applicable to PHP/source structure because this remediation changed only ignored/generated artifact topology. A redundant fresh Inspecting attempt exceeded the Console MCP transport timeout and produced no contradictory finding.
+- Browser/mobile behavioral and screenshot verification are not applicable: no user-observable UI, navigation, form, interaction, route, or flow changed.
+
+Что имеем? The factual Canon052 RED root cause is removed from the consumer filesystem without destructive cleanup, while Streaming product behavior and broker-neutral boundaries remain unchanged and deterministic RC gates are GREEN.
+Что осталось? Commit and publish this task-specific orchestration journal entry, then verify final clean synchronized Git state.
