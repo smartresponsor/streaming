@@ -24,6 +24,14 @@ final readonly class StreamMetadataStamp implements StampInterface
             throw new InvalidArgumentException('Stream name must not contain leading or trailing whitespace.');
         }
 
+        if (null !== $this->key && '' === trim($this->key)) {
+            throw new InvalidArgumentException('Partition key must not be empty.');
+        }
+
+        if (null !== $this->key && $this->key !== trim($this->key)) {
+            throw new InvalidArgumentException('Partition key must not contain leading or trailing whitespace.');
+        }
+
         if ($this->schemaVersion < 1) {
             throw new InvalidArgumentException('Schema version must be greater than zero.');
         }

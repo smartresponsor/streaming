@@ -61,4 +61,20 @@ final class StreamMetadataStampTest extends TestCase
         self::assertSame('order-42', $restored->key);
         self::assertSame(3, $restored->schemaVersion);
     }
+
+    public function testItRejectsABlankPartitionKey(): void
+    {
+        $this->expectException(InvalidArgumentException::class);
+        $this->expectExceptionMessage('Partition key must not be empty.');
+
+        new StreamMetadataStamp('order-events', '   ');
+    }
+
+    public function testItRejectsAPartitionKeyWithBoundaryWhitespace(): void
+    {
+        $this->expectException(InvalidArgumentException::class);
+        $this->expectExceptionMessage('Partition key must not contain leading or trailing whitespace.');
+
+        new StreamMetadataStamp('order-events', ' order-42 ');
+    }
 }
